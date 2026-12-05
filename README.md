@@ -4,7 +4,8 @@ A lightweight Chrome extension for KIET's EduVverse portal (kiet.eduvverse.com) 
 
 ⚠️ Unofficial project. Not affiliated with, endorsed by, or connected to KIET or ProgSolv Technologies / EduVverse.
 
-<img width="959" height="436" alt="image" src="https://github.com/user-attachments/assets/9c238c9e-56b6-445b-9f0e-cf69b0b3def4" />
+<img width="959" height="398" alt="image" src="https://github.com/user-attachments/assets/3763de52-bc46-49e0-92bd-7516edb0288d" />
+
 
 ✨ Features
 Per-subject "can miss" box: injected right inside each attendance card.
