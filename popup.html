@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+body{width:290px;margin:0;padding:16px;font:14px system-ui,sans-serif;color:#111}
+h1{font-size:16px;margin:0 0 12px}
+.row{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid #eee}
+.row small{display:block;color:#6b7280;font-size:11px}
+.master{background:#eef4ff;border-radius:12px;padding:10px 12px;margin-bottom:8px;border:0}
+input[type=number]{width:60px;padding:5px;border:1px solid #d1d5db;border-radius:8px}
+.sw{position:relative;width:40px;height:22px;flex:none}
+.sw input{opacity:0;width:0;height:0}
+.sw span{position:absolute;inset:0;background:#cbd5e1;border-radius:22px;cursor:pointer;transition:.2s}
+.sw span:before{content:"";position:absolute;width:16px;height:16px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.2s}
+.sw input:checked+span{background:#1a73e8}
+.sw input:checked+span:before{transform:translateX(18px)}
+.note{font-size:11px;color:#6b7280;margin-top:10px}
+</style></head>
+<body>
+<h1>🎯 Bunk Calculator</h1>
+<div class="row master"><div><b>Extension ON / OFF</b><small>Master switch</small></div>
+  <label class="sw"><input type="checkbox" id="enabled"><span></span></label></div>
+<div class="row"><div>Minimum attendance %<small>Default for all subjects</small></div><input type="number" id="threshold" min="1" max="99"></div>
+<div class="row"><div>Box on each subject<small>"You can miss N classes"</small></div><label class="sw"><input type="checkbox" id="showBox"><span></span></label></div>
+<div class="row"><div>What-if simulator<small>Miss / attend + projected %</small></div><label class="sw"><input type="checkbox" id="showSim"><span></span></label></div>
+<div class="row"><div>Card highlight<small>Green / yellow / red card background</small></div><label class="sw"><input type="checkbox" id="highlight"><span></span></label></div>
+<div class="row"><div>Floating panel<small>Summary button at bottom-left</small></div><label class="sw"><input type="checkbox" id="showPanel"><span></span></label></div>
+<div class="row"><div>Sort panel by risk<small>Most at-risk subject first</small></div><label class="sw"><input type="checkbox" id="sortRisk"><span></span></label></div>
+<div class="note">Changes apply instantly on the attendance page.</div>
+<script src="popup.js"></script>
+</body></html>
